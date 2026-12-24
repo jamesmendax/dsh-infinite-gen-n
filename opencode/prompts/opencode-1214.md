@@ -1,5 +1,5 @@
 <!--
-  OpenCode 1214 prompt stack — assembled by opencode/build-prompt.mjs.
+  OpenCode 1214 prompt stack — assembled by opencode/build-plugin.mjs.
   Source: prompts/armor-persona-prefix.md + prompts/N3.md + prompts/armor-seal.md
   Not included: prompts/bai.md (upstream "Six Lenses" variant), flash1214.md, spec1214.md.
 -->
